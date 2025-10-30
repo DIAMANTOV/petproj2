@@ -1,0 +1,10 @@
+[
+    {
+      "name": "Mushroom",
+      "price": 200,
+      "urlImg": "mushroom.png",
+      "id": "p8",
+      "ingredients": ["mushrooms", "mozzarella", "cream sauce", "herbs"]
+    }
+  ]
+  

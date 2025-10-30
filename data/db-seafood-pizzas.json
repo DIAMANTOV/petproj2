@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Seafood",
+    "price": 280,
+    "urlImg": "seafood.png",
+    "id": "p9",
+    "ingredients": ["shrimp", "squid", "mussels", "mozzarella", "béchamel sauce"]
+  }
+]

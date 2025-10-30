@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Fanta",
+    "price": 30,
+    "urlImg": "fanta.png",
+    "id": "d0"
+  },
+  {
+    "name": "Pepsi",
+    "price": 50,
+    "urlImg": "pepsi.png",
+    "id": "d1"
+  },
+  {
+    "name": "Sprite",
+    "price": 25,
+    "urlImg": "sprite.png",
+    "id": "d2"
+  },
+  {
+    "name": "Mirinda",
+    "price": 35,
+    "urlImg": "mirinda.png",
+    "id": "d3"
+  },
+  {
+    "name": "Cola",
+    "price": 35,
+    "urlImg": "cola.png",
+    "id": "d4"
+  }
+]

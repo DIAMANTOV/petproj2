@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Hawaiian",
+    "price": 150,
+    "urlImg": "havai.png",
+    "id": "p0",
+    "ingredients": ["pineapple", "ham", "mozzarella", "tomato sauce"]
+  },
+  {
+    "name": "Pepperoni",
+    "price": 200,
+    "urlImg": "peperoni.png",
+    "id": "p1",
+    "ingredients": ["pepperoni", "mozzarella", "tomato sauce", "oregano"]
+  },
+  {
+    "name": "Four Cheese",
+    "price": 250,
+    "urlImg": "4cheese.png",
+    "id": "p2",
+    "ingredients": ["mozzarella", "gorgonzola", "parmesan", "brie", "cream sauce"]
+  },
+  {
+    "name": "Pepsi",
+    "price": 30,
+    "urlImg": "pepsi.png",
+    "id": "d1"
+  },
+  {
+    "name": "Sprite",
+    "price": 25,
+    "urlImg": "sprite.png",
+    "id": "d2"
+  }
+]

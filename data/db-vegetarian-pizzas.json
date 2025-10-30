@@ -1,0 +1,37 @@
+[
+  {
+    "name": "4 Cheese",
+    "price": 250,
+    "urlImg": "4cheese.png",
+    "id": "p2",
+    "ingredients": ["mozzarella", "gorgonzola", "parmesan", "brie", "cream sauce"]
+  },
+  {
+    "name": "Margherita",
+    "price": 220,
+    "urlImg": "margarita.png",
+    "id": "p3",
+    "ingredients": ["mozzarella", "tomatoes", "basil", "tomato sauce"]
+  },
+  {
+    "name": "Vegetarian",
+    "price": 190,
+    "urlImg": "veggie.png",
+    "id": "p7",
+    "ingredients": ["eggplant", "zucchini", "sweet pepper", "tomatoes", "mozzarella", "basil"]
+  },
+  {
+    "name": "Mushroom",
+    "price": 200,
+    "urlImg": "mushroom.png",
+    "id": "p8",
+    "ingredients": ["champignon mushrooms", "mozzarella", "cream sauce", "herbs"]
+  },
+  {
+    "name": "Seafood",
+    "price": 280,
+    "urlImg": "seafood.png",
+    "id": "p9",
+    "ingredients": ["shrimp", "squid", "mussels", "mozzarella", "béchamel sauce"]
+  }
+]

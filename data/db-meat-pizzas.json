@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Hawaiian",
+    "price": 150,
+    "urlImg": "havai.png",
+    "id": "p0",
+    "ingredients": ["pineapple", "ham", "mozzarella", "tomato sauce"]
+  },
+  {
+    "name": "Pepperoni",
+    "price": 200,
+    "urlImg": "peperoni.png",
+    "id": "p1",
+    "ingredients": ["pepperoni", "mozzarella", "tomato sauce", "oregano"]
+  },
+  {
+    "name": "Mexican",
+    "price": 240,
+    "urlImg": "mexican.png",
+    "id": "p4",
+    "ingredients": ["chili", "chicken", "bell pepper", "corn", "mozzarella", "chili sauce"]
+  },
+  {
+    "name": "Carbonara",
+    "price": 260,
+    "urlImg": "carbonara.png",
+    "id": "p5",
+    "ingredients": ["bacon", "egg", "parmesan", "cream sauce", "mozzarella"]
+  },
+  {
+    "name": "Salami",
+    "price": 210,
+    "urlImg": "salami.png",
+    "id": "p6",
+    "ingredients": ["salami", "mozzarella", "tomato sauce", "olive oil"]
+  }
+]
